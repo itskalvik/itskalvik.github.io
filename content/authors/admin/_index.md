@@ -20,18 +20,18 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Postdoctoral Researcher
+role: Applied Scientist
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: Texas A&M University
-    url: https://www.tamu.edu
+  - name: Fauna Robotics
+    url: https://faunarobotics.com/
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
-  - icon: at-symbol
-    url: 'mailto:itskalvik@tamu.edu'
+  - icon: envelope
+    url: 'mailto:itskalvik@gmail.com'
     label: E-mail Me
   - icon: brands/github
     url: https://github.com/itskalvik
@@ -41,10 +41,12 @@ profiles:
     url: https://scholar.google.com/citations?hl=en&user=hs0VeDIAAAAJ
 
 interests:
+  - Path Planning & Navigation
+  - Spatial Intelligence
+  - Bayesian Learning
   - Informative path planning
   - Sensor Placement
   - Marine Robotics
-  - Bayesian Learning
 
 education:
   - area: PhD in Computer Science
@@ -60,12 +62,18 @@ education:
     date_start: 2014-08-01
     date_end: 2018-05-31
 work:
+  - position: Applied Scientist
+    company_name: Fauna Robotics
+    company_url: ''
+    company_logo: ''
+    date_start: '2026-11-30'
+    date_end: ''
   - position: Postdoctoral Researcher
     company_name: Texas A&M University
     company_url: ''
     company_logo: ''
     date_start: 2024-10-01
-    date_end: ''
+    date_end: '2026-10-31'
   - position: AI/Machine Learning Fellow Intern
     company_name: GE Research
     company_url: ''
@@ -87,10 +95,10 @@ awards:
 
 ## About Me
 
-Research scientist specializing at the intersection of machine learning and field robotics. Backed by extensive hands-on experience, with a proven track record of translating complex algorithms into field-ready solutions and deploying physical robots in dynamic, real-world environments.
+Applied Scientist on the Spatial Intelligence team at Fauna Robotics, working on path planning and navigation for humanoid robots. With a research background at the intersection of machine learning and field robotics, I am backed by extensive hands-on experience translating complex algorithms into field-ready solutions and deploying physical robots in real-world environments.
 
 ### **Core Expertise:**
 
 **Machine Learning:** Bayesian learning theory, Gaussian \& Sparse Gaussian processes, real-time applications.\
-**Sensing \& Navigation:** Multi-modal sensing (camera, sonar, radar), robust autonomous navigation systems.\
+**Planning & Navigation:** Path planning, spatial intelligence, multi-modal sensing (camera, sonar, radar), robust autonomous navigation systems.\
 **Hardware \& Deployment:** Real-world robotic deployment with resource-constrained edge devices.
